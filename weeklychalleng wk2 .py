@@ -1,3 +1,4 @@
+#Program 1
 # Ask for the user's input 
 user_input = input("Enter numbers separated by space: ")
 
